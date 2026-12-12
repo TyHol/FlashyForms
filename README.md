@@ -26,9 +26,15 @@ A colour-blind friendly blue/orange scheme is available.
 ### From URL
 1. In QField, open **Settings → Plugin Manager**.
 2. Tap **Install from URL**.
-3. Enter:
-   `https://github.com/TyHol/FlashyForms/archive/refs/heads/main.zip`
+3. Enter the link to the latest release (v0.1):
+   `https://github.com/TyHol/FlashyForms/archive/refs/tags/v0.1.zip`
+   or scan this QR code with your device and copy the link it opens:
+
+   <img src="docs/install-qr-v0.1.png" alt="QR code for the v0.1 install link" width="200">
 4. Enable the plugin.
+
+To try the latest unreleased code instead, use
+`https://github.com/TyHol/FlashyForms/archive/refs/heads/main.zip`.
 
 ### Manual
 1. Download or clone this repository.
@@ -58,6 +64,7 @@ Settings are remembered between sessions.
 - `metadata.txt`: name, description, author and version shown in QField
 - `icon.svg`: plugin icon
 - `beep_up.wav`, `beep_down.wav`, `beep_limit.wav`: the sounds
+- `docs/install-qr-v0.1.png`: QR code for the v0.1 install link
 
 ## License
 
