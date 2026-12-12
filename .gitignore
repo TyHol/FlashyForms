@@ -1,0 +1,10 @@
+*.pyc
+__pycache__/
+*.zip
+*.bak
+.DS_Store
+Thumbs.db
+
+# local editor / Claude Code settings
+.claude/
+.vscode/
