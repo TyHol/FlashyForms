@@ -1,4 +1,4 @@
-# FlashyForms
+# Flashy Forms
 
 A QField plugin that lets you know a value really changed, without
 having to look at the screen.

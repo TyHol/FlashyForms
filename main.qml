@@ -1,4 +1,4 @@
-// Range Flash & Beep — QField app plugin
+// Flashy Forms — QField app plugin
 //
 // Whenever a Range (number) field is changed with its + / - buttons
 // (or by typing), in any layer's feature form, including child forms
@@ -49,7 +49,7 @@ Item {
   // Remembered between sessions; changed from the settings dialog
   Settings {
     id: settings
-    category: "RangeFlashBeep"
+    category: "FlashyForms"
     property bool flashEnabled: true
     property bool beepEnabled: true
     property bool vibrateEnabled: true
@@ -248,7 +248,7 @@ Item {
     height: Math.min(implicitHeight, (plugin.mainWindow ? plugin.mainWindow.height : implicitHeight + 24) - 24)
     x: ((plugin.mainWindow ? plugin.mainWindow.width : width) - width) / 2
     y: Math.max(12, ((plugin.mainWindow ? plugin.mainWindow.height : height) - height) * 0.3)
-    title: qsTr("Range Flash & Beep")
+    title: qsTr("Flashy Forms")
     // Close button always shown below the scrolling options (with advanced
     // settings the dialog can fill the screen, leaving nowhere to tap outside)
     standardButtons: Dialog.Close
@@ -610,9 +610,9 @@ Item {
 
   function log(message) {
     try {
-      iface.logMessage("Range Flash & Beep: " + message);
+      iface.logMessage("Flashy Forms: " + message);
     } catch (e) {
-      console.log("Range Flash & Beep: " + message);
+      console.log("Flashy Forms: " + message);
     }
   }
 
@@ -621,7 +621,7 @@ Item {
 
     Rectangle {
       id: flashRect
-      objectName: "rangeFlashBeepOverlay"
+      objectName: "flashyFormsOverlay"
       anchors.fill: parent
       z: 100000
       opacity: 0
@@ -751,7 +751,7 @@ Item {
   function flashWith(target, color, twice) {
     let overlay = null;
     for (let i = 0; i < target.children.length; i++) {
-      if (target.children[i].objectName === "rangeFlashBeepOverlay") {
+      if (target.children[i].objectName === "flashyFormsOverlay") {
         overlay = target.children[i];
         break;
       }
