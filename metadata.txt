@@ -1,5 +1,7 @@
+[general]
 name=Flashy Forms
 description=Flashes Range (number) fields (or the whole form) once in green with a high beep and one vibration when the value goes up, and in red with a low beep and two shorter vibrations when it goes down (optional double flash). Colour-blind friendly blue/orange colours available. Works in every layer's feature form, including child forms opened from relation editors. Also gives feedback for checkbox fields (on = up, off = down) and slider fields (once, when the slider is let go), and warns with a grey flash, a buzz and a long vibration when + is pressed at a field's maximum or - at its minimum. Settings (cog button): switch each effect on or off; tick 'Show advanced settings' for colours, flash area, double flash, flash length (brief flash to slow fade), beep volume, sound player, vibration lengths and gap, checkbox, slider and limit feedback. Test buttons included.
 author=TYHOL
 icon=icon.svg
 version=0.1
+homepage=https://github.com/TyHol/FlashyForms
